@@ -4,4 +4,4 @@ Tetris
 
 ## Screenshot
 
-![tetris.png](https://raw.githubusercontent.com/wiki/koturn/Tetris/image/tetris.png)
+![tetris.png](https://raw.githubusercontent.com/wiki/koturn/Tetris/image/tetris.gif)
